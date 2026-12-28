@@ -20,7 +20,7 @@
   <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-<p align="center"><a href="https://geetree.app/en/"><img src=".github/media/demo.gif" alt="GeeTree opening and searching a repository with 1.5 million commits" width="100%"></a></p>
+<p align="center"><a href="https://geetree.app/en/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/media/demo-dark.gif"><img src=".github/media/demo-light.gif" alt="GeeTree opening and searching a repository with 1.5 million commits" width="100%"></picture></a></p>
 
 <table align="center"><tr><td align="center"><h3>1.5M</h3><sub>commits, open in a second</sub></td><td align="center"><h3>0.5 s</h3><sub>to the first screen of commits</sub></td><td align="center"><h3>77 ms</h3><sub>to search 1.5 million commits</sub></td><td align="center"><h3>3</h3><sub>macOS · Windows · Linux</sub></td></tr></table>
 
