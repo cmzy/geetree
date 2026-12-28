@@ -22,7 +22,7 @@
 
 <p align="center"><a href="https://geetree.app/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/media/demo-dark.gif"><img src=".github/media/demo-light.gif" alt="GeeTree 打开 150 万个提交的仓库并搜索的演示" width="100%"></picture></a></p>
 
-<table align="center"><tr><td align="center"><h3>150 万</h3><sub>个提交，直接秒开</sub></td><td align="center"><h3>0.5 s</h3><sub>第一屏提交上屏</sub></td><td align="center"><h3>77 ms</h3><sub>全量搜索 150 万个提交</sub></td><td align="center"><h3>3 平台</h3><sub>macOS · Windows · Linux</sub></td></tr></table>
+<table align="center"><tr><td align="center"><h3>150 万</h3><sub>个提交，直接秒开</sub></td><td align="center"><h3>0.5 s</h3><sub>第一屏提交上屏</sub></td><td align="center"><h3>0.6 s</h3><sub>全量搜索 150 万个提交</sub></td><td align="center"><h3>3 平台</h3><sub>macOS · Windows · Linux</sub></td></tr></table>
 
 ## 为超大仓库设计
 
@@ -50,7 +50,7 @@ Rust + GPUI，纯 GPU 渲染，丝滑滚动。
 
 ## 原生开发，超大仓库也能秒搜
 
-150 万个提交，毫秒级搜索。提交信息、作者、路径，每个提交的 diff 也能搜。
+150 万个提交，零点几秒搜完。提交信息、作者、路径，每个提交的 diff 也能搜。
 
 <picture><source media="(prefers-color-scheme: dark)" srcset=".github/media/search-dark.gif"><img src=".github/media/search-light.gif" alt="搜索提交信息与 diff 内容" width="100%"></picture>
 
